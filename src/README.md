@@ -1,7 +1,7 @@
 # Battleship: Fleet Command
 
 ## Demo
-Demo Video: PASTE-YOUR-VIDEO-LINK-HERE
+Demo Video:(https://drive.google.com/file/d/1Sr8skl_a6Sc4jk3U66BMl60cDL-KG_kW/view?usp=sharing)
 
 ## GitHub Repository
 GitHub Repo: https://github.com/nicholaste329-sudo/Final-Project-.git
